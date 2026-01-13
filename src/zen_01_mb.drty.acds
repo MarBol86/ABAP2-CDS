@@ -1,0 +1,17 @@
+@EndUserText.label: '5.1. Enum Type – Definición'
+define type ZEN_01_MB : abap.char(1) enum
+{
+    // Nombre = valor
+    @EndUserText.label: 'Draft'
+    Draft = initial; //El primer valor debe tener siempre inicial con la palabra INITIAL
+    @EndUserText.label: 'Posted'
+    Posted = 'X';
+    @EndUserText.label: 'Cancelled'
+    Cancelled = 'C';
+    @EndUserText.label: 'Unpaid'
+    Unpaid = 'U';
+    @EndUserText.label: 'Payed'
+    Payed = 'P';
+    @EndUserText.label: 'Overdue'
+    Overdue = 'O';
+}

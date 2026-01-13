@@ -1,0 +1,5 @@
+@EndUserText.label: '4.3. Servicio OData – Publicación'
+define service ZSD_CDS_56_MB {
+  expose ZI_CDS_56_MB as Booking;
+  expose ZI_CDS_58_MB as BookingBO;
+}

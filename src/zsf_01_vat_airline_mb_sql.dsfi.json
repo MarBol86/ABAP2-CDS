@@ -1,0 +1,14 @@
+{
+  "formatVersion": "1",
+  "header": {
+    "description": "VAT by AirlineCode",
+    "originalLanguage": "en",
+    "abapLanguageVersion": "cloudDevelopment"
+  },
+  "scalarFunctionName": "ZSF_01_VAT_AIRLINE_MB",
+  "engine": "sqlEngine",
+  "sqlProperties": {
+    "amdpReference": "zcl_scalarfunctions_mb=>vat_by_airline",
+    "autoExposedInSqlServices": false
+  }
+}

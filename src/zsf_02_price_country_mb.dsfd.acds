@@ -1,0 +1,7 @@
+define scalar function ZSF_02_price_country_mb
+  with parameters
+     pCountryCode : abap.char(3), //land1 en no trial
+     pBookingPrice: abap.curr(16,2)
+      with reference type #CUKY //Puede ser una colección entre corchetes
+  returns abap.curr(16,2)
+    with reference type of pBookingPrice;

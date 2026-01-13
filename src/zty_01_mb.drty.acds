@@ -1,0 +1,2 @@
+@EndUserText.label: '5.3. CDS Type'
+define type ZTY_01_MB : /dmo/booking_id;

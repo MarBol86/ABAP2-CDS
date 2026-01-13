@@ -1,0 +1,7 @@
+@EndUserText.label: '2.8. Acceso Privilegiado'
+@MappingRole: true
+define role ZAC_MB_07 {
+    grant select on zi_cds_38_mb
+                 where false;
+                        
+}

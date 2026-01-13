@@ -1,0 +1,19 @@
+@Metadata.layer: #CORE
+//Las capas representan prioridades ya que para un mismo CDS podemos crear múltiples Metadata Extensions
+//En la renderización se tendrá en cuenta las anotaciones para el campo en la capa con mayor prioridad
+//Del mayor prioridad a menor
+//1- #CUSTOMER
+//2- #PARTNER
+//3- #INDUSTRY
+//4- #LOCALIZATION
+//5- #CORE
+annotate entity ZI_CDS_45_MB with
+parameters 
+@EndUserText.label: 'Postal Code'
+pPostalCode 
+{
+  @UI.dataFieldDefault: [{ importance: #MEDIUM }]
+  @UI.lineItem: [{ position: 10,
+  type: #FOR_ACTION, dataAction: 'sendInvoiceToCustomer' }] //el action debería hacer referencia a un método
+  CustomerId; //Con el nombre alias
+}

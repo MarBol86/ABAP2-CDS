@@ -1,0 +1,15 @@
+define scalar function ZSF_03_amount_qty_det_mb
+  with parameters //Pueden ser múltiples parámetros
+    p1: numeric //Nos encontramos con referencias genéricas (que para el motor SQL NO están permitidos) también se puede usar de las habituales
+      with reference type [ #CUKY, #UNIT, #CALC, #NONE ],
+    p2: numeric
+    with reference type [ #CUKY, #UNIT, #CALC, #NONE ]
+  returns abap.dec( 16,2 )
+    with reference type
+      case
+        when p1: #CUKY then [ reference type of p1 ]
+        //Cuando p1 tiene el mismo tipo que p2 y además es cuky y p2 es cuky
+        when p1: [ reference type of p2, #CUKY ] and p2 : #CUKY 
+             then [ reference type of p2]
+        else [ #NONE ]
+      end

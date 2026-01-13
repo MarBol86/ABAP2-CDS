@@ -1,0 +1,9 @@
+@EndUserText.label: 'Literal Access'
+@MappingRole: true // El Rol está mapeado
+define role ZAC_MB_01 {            //Define un rol
+    grant select on ZI_CDS_33_MB   //Otorga lectura a un determinado CDS
+               where CountryCode = 'ES'; //Indicamos que se filtra sobre los datos que devuelve el CDS     
+               
+   grant select on ZI_CDS_34_MB  //Podemos mencionar otra CDS que no tiene que ver con la anterior
+               where Status = 'N';                             
+}

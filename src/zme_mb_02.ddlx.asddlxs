@@ -1,0 +1,10 @@
+@Metadata.layer: #LOCALIZATION
+annotate entity ZI_CDS_45_MB with
+{
+  @UI.dataFieldDefault: [{ importance: #HIGH}]
+  @UI.lineItem: [{ position: 30,
+  type: #FOR_ACTION, dataAction: 'sendInvoiceToCustomer' }]
+  @EndUserText.label: 'Customer'
+  CustomerId;
+  //Se convervan las propiedades de la prioridad más alta
+}

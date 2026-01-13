@@ -1,0 +1,14 @@
+{
+  "formatVersion": "1",
+  "header": {
+    "description": "3.6. Scalar Function con Tipo Referenciado",
+    "originalLanguage": "en",
+    "abapLanguageVersion": "cloudDevelopment"
+  },
+  "scalarFunctionName": "ZSF_02_PRICE_COUNTRY_MB",
+  "engine": "sqlEngine",
+  "sqlProperties": {
+    "amdpReference": "zcl_scalarfunctions_mb=>booking_price_by_country",
+    "autoExposedInSqlServices": false
+  }
+}
